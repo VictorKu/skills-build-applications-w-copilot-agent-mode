@@ -57,3 +57,4 @@ Record the commands you run and what each failure means.
 - Frontend build command: `npm run build --prefix octofit-tracker/frontend`
   - Runs TypeScript validation and creates the Vite production bundle.
   - Result: passed.
+  
